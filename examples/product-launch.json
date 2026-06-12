@@ -1,0 +1,9 @@
+{
+  "name": "MyAIPA Launch Sprint",
+  "objective": "Convert qualified service businesses into booked discovery calls.",
+  "audience": "Local service business owners who miss calls while serving customers.",
+  "offer": "AI phone assistant that answers calls, qualifies leads, and follows up automatically.",
+  "channels": ["landing_page", "email", "sms", "paid_social"],
+  "constraints": ["launch in 10 days", "small creative team", "must sound human and trustworthy"],
+  "success_metrics": ["booked calls", "cost per lead", "reply rate", "landing page conversion rate"]
+}
